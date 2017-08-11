@@ -1,1 +1,0 @@
-* [1.0.25-beta](https://www.nuget.org/packages/TeamCity.Dotnet.Integration/1.0.25-beta)
